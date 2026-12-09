@@ -1,0 +1,45 @@
+
+{
+  "appTitle": "Notice Board",
+  "notices": "Notices",
+  "switchLanguage": "Switch Language",
+
+  "filter": {
+    "all": "All",
+    "unread": "Unread",
+    "exams": "Exams",
+    "classes": "Classes",
+    "general": "General"
+  },
+
+  "category": {
+    "classes": "Classes",
+    "general": "General",
+    "exams": "Exams"
+  },
+
+  "new": "NEW",
+  "markAllRead": "Mark All Read",
+  "retry": "Retry",
+  "saveFailed": "Couldn't save your changes. The notice is unread again.",
+
+  "error": {
+    "title": "Something went wrong",
+    "body": "Unable to load notices. Please try again."
+  },
+
+  "empty": {
+    "title": "No notices available",
+    "body": "There are no notices to show right now."
+  },
+
+  "caughtUp": {
+    "title": "You're all caught up!",
+    "body": "You have no unread notices."
+  },
+
+  "noMatch": {
+    "title": "No matching notices",
+    "body": "Try selecting another filter."
+  }
+}
